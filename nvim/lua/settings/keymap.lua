@@ -24,6 +24,7 @@ end
 
 map("n", "<F3>", ":set relativenumber!<CR>", opts)
 map("n", "<F4>", ":set list!<CR>", opts)
+map("n", "<F5>", ":set wrap!<CR>", opts)
 map("v", "J", ":m '>+1<CR>gv=gv", opts)
 map("v", "K", ":m '<-2<CR>gv=gv", opts)
 map("v", "<", "<gv", opts)
