@@ -1,42 +1,44 @@
 vim.g.python3_host_prog = "/usr/bin/python"
-local o = vim.opt
 
-o.tabstop = 2
-o.shiftwidth = 2
-o.expandtab = true
-o.autoindent = true
-o.wrap = false
-o.clipboard = "unnamedplus"
-o.listchars = { tab = ">>>", trail = "·", precedes = "←", extends = "→", eol = "↲", nbsp = "␣" }
-o.swapfile = false
-o.showmatch = true
-o.undofile = true
+vim.opt.tabstop = 2
+vim.opt.shiftwidth = 2
+vim.opt.expandtab = true
+vim.opt.autoindent = true
+vim.opt.wrap = false
+vim.opt.clipboard = "unnamedplus"
+vim.opt.listchars = { tab = ">>>", trail = "·", precedes = "←", extends = "→", eol = "↲", nbsp = "␣" }
+vim.opt.swapfile = false
+vim.opt.showmatch = true
+vim.opt.undofile = true
 
-o.splitright = true
-o.splitbelow = true
+vim.opt.splitright = true
+vim.opt.splitbelow = true
 
-o.ignorecase = true
-o.smartcase = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
 
-o.relativenumber = true
-o.number = true
-o.fillchars = { vert = " ", eob = " " }
-o.cursorline = true
-o.termguicolors = true
-o.signcolumn = "yes"
-o.title = true
-o.ch = 0
+vim.opt.relativenumber = true
+vim.opt.number = true
+vim.opt.fillchars = { vert = " ", eob = " " }
+vim.opt.cursorline = true
+vim.opt.termguicolors = true
+vim.opt.signcolumn = "yes"
+vim.opt.title = true
+vim.opt.ch = 0
 
-o.foldlevel = 99
-o.foldlevelstart = 99
-o.foldenable = true
-o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
+vim.opt.foldenable = true
+vim.opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
 
 vim.cmd("au TextYankPost * silent! lua vim.highlight.on_yank()")
 
 vim.filetype.add({
   extension = { service = "dosini", tcss = "css" },
-  filename = { ["project.godot"] = "dosini" },
+  filename = {
+    [".xinitrc"] = "sh",
+    ["project.godot"] = "dosini",
+  },
   pattern = {
     [".*/.github/workflows/.*"] = "yaml.ghactions",
     [".*/.ssh/hosts/*"] = "sshconfig",

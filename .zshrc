@@ -3,7 +3,7 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 if [ -z "${DISPLAY}" ] && [ "${XDG_VTNR}" -eq 1 ]; then
-    exec startx
+    MOZ_WAKE_LOCK_TYPE=XScreenSaver exec startx
 fi
 
 ZSH=/usr/share/oh-my-zsh/
