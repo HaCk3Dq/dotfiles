@@ -7,6 +7,7 @@ home_configs = {
     ".gitconfig": "~/.gitconfig",
     ".xinitrc": "~/.xinitrc",
     ".zshrc": "~/.zshrc",
+    ".zprofile": "~/.zprofile",
     ".gtkrc-2.0": "~/.gtkrc-2.0",
     ".tmux.conf": "~/.tmux.conf",
     ".p10k.zsh": "~/.p10k.zsh",
