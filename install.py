@@ -16,6 +16,7 @@ home_configs = {
     "gpg-agent.conf": "~/.gnupg/gpg-agent.conf",
     "gtk-3.0": "~/.config/gtk-3.0",
     "gtk-4.0": "~/.config/gtk-4.0",
+    "icons/default/index.theme": "~/.icons/default/index.theme",
     "htop": "~/.config/htop",
     "i3": "~/.config/i3",
     "nvim": "~/.config/nvim",

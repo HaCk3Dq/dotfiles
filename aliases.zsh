@@ -85,6 +85,7 @@ rectwl() {
 }
 
 alias S='sudo pacman -S'
+alias Sy='sudo pacman -Sy'
 alias Sc='echo "\n" | sudo pacman -Sc'
 alias Ss='yay -Ss'
 alias Syu='yay -Syu'
